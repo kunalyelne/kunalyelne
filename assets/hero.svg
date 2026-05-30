@@ -1,0 +1,105 @@
+<svg width="1200" height="430" viewBox="0 0 1200 430" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#070A12"/>
+      <stop offset="0.52" stop-color="#111827"/>
+      <stop offset="1" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 110) rotate(44.6) scale(360 260)">
+      <stop stop-color="#60A5FA" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#60A5FA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(930 290) rotate(32.7) scale(350 240)">
+      <stop stop-color="#A78BFA" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card" x1="180" y1="92" x2="1020" y2="338" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111827" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#020617" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="shadow" x="118" y="42" width="964" height="356" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="18"/>
+      <feGaussianBlur stdDeviation="31"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.02 0 0 0 0 0.04 0 0 0 0 0.09 0 0 0 0.55 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_1"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_1" result="shape"/>
+    </filter>
+    <clipPath id="clip">
+      <rect x="150" y="70" width="900" height="290" rx="30"/>
+    </clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .sans { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      @keyframes floatA { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+      @keyframes floatB { 0%,100% { transform: translateY(0); } 50% { transform: translateY(8px); } }
+      @keyframes floatC { 0%,100% { transform: translate(0,0); } 50% { transform: translate(8px,-6px); } }
+      @keyframes pulse { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+      .float-a { animation: floatA 5.8s ease-in-out infinite; }
+      .float-b { animation: floatB 6.4s ease-in-out infinite; }
+      .float-c { animation: floatC 7.2s ease-in-out infinite; }
+      .pulse { animation: pulse 2.8s ease-in-out infinite; }
+      .icon-tile { fill: #0F172A; stroke: #334155; stroke-width: 1.5; }
+      .icon-img { width: 26px; height: 26px; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="430" rx="36" fill="url(#bg)"/>
+  <rect width="1200" height="430" rx="36" fill="url(#glowA)"/>
+  <rect width="1200" height="430" rx="36" fill="url(#glowB)"/>
+
+  <g opacity="0.22">
+    <path d="M0 88H1200M0 176H1200M0 264H1200M0 352H1200" stroke="#94A3B8"/>
+    <path d="M120 0V430M240 0V430M360 0V430M480 0V430M600 0V430M720 0V430M840 0V430M960 0V430M1080 0V430" stroke="#94A3B8"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="150" y="70" width="900" height="290" rx="30" fill="url(#card)" stroke="#243044"/>
+    <g clip-path="url(#clip)">
+      <circle cx="985" cy="96" r="120" fill="#7C3AED" opacity="0.14"/>
+      <circle cx="220" cy="333" r="140" fill="#2563EB" opacity="0.14"/>
+    </g>
+  </g>
+
+  <g clip-path="url(#clip)">
+    <g class="float-b">
+      <rect class="icon-tile" x="620" y="136" width="46" height="46" rx="16"/>
+      <image x="630" y="146" width="26" height="26" href="https://cdn.simpleicons.org/swift/F05138" preserveAspectRatio="xMidYMid meet"/>
+    </g>
+    <g class="float-c">
+      <rect class="icon-tile" x="824" y="88" width="54" height="54" rx="18"/>
+      <image x="838" y="102" width="26" height="26" href="https://cdn.simpleicons.org/kotlin/7F52FF" preserveAspectRatio="xMidYMid meet"/>
+    </g>
+
+    <g class="float-c" opacity="0.86">
+      <rect class="icon-tile" x="646" y="268" width="46" height="46" rx="16"/>
+      <image x="656" y="278" width="26" height="26" href="https://cdn.simpleicons.org/googlecloud/4285F4" preserveAspectRatio="xMidYMid meet"/>
+    </g>
+    <g class="float-a">
+      <rect class="icon-tile" x="742" y="190" width="54" height="54" rx="18"/>
+      <image x="756" y="204" width="26" height="26" href="https://cdn.simpleicons.org/amazonwebservices/FF9900" preserveAspectRatio="xMidYMid meet"/>
+    </g>
+    <g class="float-b">
+      <rect class="icon-tile" x="812" y="288" width="54" height="54" rx="18"/>
+      <image x="826" y="302" width="26" height="26" href="https://cdn.simpleicons.org/kubernetes/326CE5" preserveAspectRatio="xMidYMid meet"/>
+    </g>
+    <g class="float-c">
+      <rect class="icon-tile" x="940" y="280" width="54" height="54" rx="18"/>
+      <image x="954" y="294" width="26" height="26" href="https://cdn.simpleicons.org/openai/10A37F" preserveAspectRatio="xMidYMid meet"/>
+    </g>
+  </g>
+
+  <g>
+    <text x="210" y="150" class="sans" font-size="18" font-weight="700" letter-spacing="3" fill="#93C5FD">KUNAL YELNE</text>
+    <text x="210" y="205" class="sans" font-size="44" font-weight="800" fill="#F8FAFC">Building AI products</text>
+    <text x="210" y="257" class="sans" font-size="44" font-weight="800" fill="#F8FAFC">with taste and scale.</text>
+    <text x="212" y="306" class="mono" font-size="18" fill="#CBD5E1">ElevenLabs · Mobile · Infra · Fitlane</text>
+  </g>
+
+  <g class="pulse">
+    <circle cx="207" cy="330" r="5" fill="#34D399"/>
+    <text x="224" y="336" class="mono" font-size="15" fill="#94A3B8">shipping thoughtful systems</text>
+  </g>
+</svg>
